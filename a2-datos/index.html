@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>BuildPC | Inventario</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>BuildPC</h1>
+        <p>Actividad 02 - Objetos, arrays y JSON</p>
+    </header>
+
+    <main>
+
+        <section class="estadisticas">
+
+            <article class="tarjeta">
+                <p>Total de productos</p>
+                <h2 id="totalProductos">0</h2>
+            </article>
+
+            <article class="tarjeta">
+                <p>Productos disponibles</p>
+                <h2 id="totalDisponibles">0</h2>
+            </article>
+
+            <article class="tarjeta">
+                <p>Valor del inventario</p>
+                <h2 id="totalInventario">0</h2>
+            </article>
+
+        </section>
+
+        <section class="inventario">
+
+            <h2>Inventario de componentes</h2>
+
+            <div class="botones">
+                <button id="btnTodos">Todos</button>
+
+                <button id="btnDisponibles">
+                    Disponibles
+                </button>
+
+                <button id="btnAgotados">
+                    Agotados
+                </button>
+            </div>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Producto</th>
+                            <th>Categoría</th>
+                            <th>Precio</th>
+                            <th>Stock</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="productos"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Diseño Web II | Actividad 02
+    </footer>
+
+</body>
+</html>
