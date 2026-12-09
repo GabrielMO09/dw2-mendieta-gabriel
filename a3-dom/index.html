@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BuildPC | Actividad 03</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Build<span>PC</span></h1>
+        <p>Sistema de inventario de componentes</p>
+        <small>Actividad 03 - Diseño Web II</small>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- Estadísticas -->
+        <section class="estadisticas">
+
+            <div class="indicador">
+                <p>Productos registrados</p>
+                <h2 id="totalProductos">0</h2>
+            </div>
+
+            <div class="indicador">
+                <p>Unidades disponibles</p>
+                <h2 id="totalStock">0</h2>
+            </div>
+
+            <div class="indicador">
+                <p>Valor del inventario</p>
+                <h2 id="valorInventario">Bs. 0</h2>
+            </div>
+
+        </section>
+
+        <!-- Formulario -->
+        <section class="panel">
+
+            <h2>Registrar componente</h2>
+
+            <form id="formulario" novalidate>
+
+                <div class="campos">
+
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre"
+                               placeholder="Ej. AMD Ryzen 7">
+                    </div>
+
+                    <div class="campo">
+                        <label for="categoria">Categoría</label>
+                        <input type="text" id="categoria"
+                               placeholder="Ej. Procesador">
+                    </div>
+
+                    <div class="campo">
+                        <label for="precio">Precio (Bs.)</label>
+                        <input type="number" id="precio"
+                               min="0.01" step="0.01"
+                               placeholder="0.00">
+                    </div>
+
+                    <div class="campo">
+                        <label for="stock">Stock</label>
+                        <input type="number" id="stock"
+                               min="0" step="1"
+                               placeholder="0">
+                    </div>
+
+                </div>
+
+                <button type="submit">
+                    + Agregar producto
+                </button>
+
+                <p id="mensaje" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Buscador -->
+        <section class="busqueda">
+
+            <h2>Catálogo de componentes</h2>
+
+            <input type="search" id="buscador"
+                   placeholder="Buscar por nombre o categoría...">
+
+            <p id="resultados"></p>
+
+        </section>
+
+        <!-- Tarjetas generadas con JavaScript -->
+        <section id="listaProductos" class="tarjetas"></section>
+
+    </main>
+
+    <footer>
+        Gabriel Mendieta Orellana | Diseño Web II
+    </footer>
+
+</body>
+</html>
