@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UserDirectory | Actividad 04</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Axios CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo">UD</div>
+            <div>
+                <h2>UserDirectory</h2>
+                <span>Diseño Web II</span>
+            </div>
+        </div>
+
+        <span id="estado-api" class="estado">
+            Conectando...
+        </span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="etiqueta">ACTIVIDAD 04 · AXIOS</span>
+
+            <h1>Directorio de usuarios</h1>
+
+            <p>
+                Consulta información de usuarios mediante
+                una API REST utilizando Axios y JavaScript.
+            </p>
+        </section>
+
+        <section class="toolbar">
+            <div class="contador">
+                <h2 id="total">0</h2>
+                <span>Usuarios registrados</span>
+            </div>
+
+            <button id="actualizar">
+                ↻ Actualizar datos
+            </button>
+        </section>
+
+        <!-- Estado de carga -->
+        <div id="cargando" class="mensaje oculto">
+            <div class="spinner"></div>
+            <p>Cargando...</p>
+        </div>
+
+        <!-- Estado de error -->
+        <div id="error" class="error oculto"></div>
+
+        <!-- Contenedor dinámico de usuarios -->
+        <section id="usuarios" class="usuarios-grid"></section>
+
+    </main>
+
+    <footer>
+        <p>Gabriel Mendieta Orellana | Diseño Web II</p>
+        <span>Consumo de API REST con Axios · 2026</span>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
